@@ -1,0 +1,77 @@
+{
+  "agent_name": "Vibe Curator Agent",
+  "agent_id": "6999619d72a2e3b0eaab9771",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "VibeCuratorResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "spots": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "type": { "type": "string" },
+                "tagline": { "type": "string" },
+                "description": { "type": "string" },
+                "priceRange": { "type": "string" },
+                "vibe": { "type": "string" },
+                "rating": { "type": "number" },
+                "estimatedTime": { "type": "string" },
+                "address": { "type": "string" },
+                "coordinates": {
+                  "type": "object",
+                  "properties": {
+                    "lat": { "type": "number" },
+                    "lng": { "type": "number" }
+                  },
+                  "required": ["lat", "lng"],
+                  "additionalProperties": false
+                },
+                "hours": { "type": "string" },
+                "tips": { "type": "string" }
+              },
+              "required": ["name", "type", "tagline", "description", "priceRange", "vibe", "rating", "estimatedTime", "address", "coordinates", "hours", "tips"],
+              "additionalProperties": false
+            }
+          },
+          "itinerary": {
+            "type": "object",
+            "properties": {
+              "stops": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "spotName": { "type": "string" },
+                    "arrivalTime": { "type": "string" },
+                    "duration": { "type": "string" },
+                    "travelToNext": { "type": "string" },
+                    "transportMode": { "type": "string" },
+                    "travelDistance": { "type": "string" }
+                  },
+                  "required": ["spotName", "arrivalTime", "duration", "travelToNext", "transportMode", "travelDistance"],
+                  "additionalProperties": false
+                }
+              },
+              "totalDuration": { "type": "string" },
+              "totalDistance": { "type": "string" }
+            },
+            "required": ["stops", "totalDuration", "totalDistance"],
+            "additionalProperties": false
+          },
+          "vibeMessage": { "type": "string" }
+        },
+        "required": ["spots", "itinerary", "vibeMessage"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "agent_name": "Vibe Curator Agent",
+  "agent_id": "6999619d72a2e3b0eaab9771",
+  "description": "Takes user's occasion, mood, interests, budget, and age preferences to search for real-time place recommendations, generate fun micro-copy descriptions for each spot, rank them by relevance, and assemble a sequenced itinerary with travel logistics. Also handles follow-up queries and proximity suggestions during the trip.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "spots": [
+      {
+        "name": "string",
+        "type": "string",
+        "tagline": "string",
+        "description": "string",
+        "priceRange": "string",
+        "vibe": "string",
+        "rating": "number",
+        "estimatedTime": "string",
+        "address": "string",
+        "coordinates": {
+          "lat": "number",
+          "lng": "number"
+        },
+        "hours": "string",
+        "tips": "string"
+      }
+    ],
+    "itinerary": {
+      "stops": [
+        {
+          "spotName": "string",
+          "arrivalTime": "string",
+          "duration": "string",
+          "travelToNext": "string",
+          "transportMode": "string",
+          "travelDistance": "string"
+        }
+      ],
+      "totalDuration": "string",
+      "totalDistance": "string"
+    },
+    "vibeMessage": "string"
+  },
+  "example_response": {
+    "spots": [
+      {
+        "name": "sample string",
+        "type": "sample string",
+        "tagline": "sample string",
+        "description": "sample string",
+        "priceRange": "sample string",
+        "vibe": "sample string",
+        "rating": 0,
+        "estimatedTime": "sample string",
+        "address": "sample string",
+        "coordinates": {
+          "lat": 0,
+          "lng": 0
+        },
+        "hours": "sample string",
+        "tips": "sample string"
+      }
+    ],
+    "itinerary": {
+      "stops": [
+        {
+          "spotName": "sample string",
+          "arrivalTime": "sample string",
+          "duration": "sample string",
+          "travelToNext": "sample string",
+          "transportMode": "sample string",
+          "travelDistance": "sample string"
+        }
+      ],
+      "totalDuration": "sample string",
+      "totalDistance": "sample string"
+    },
+    "vibeMessage": "sample string"
+  }
+}

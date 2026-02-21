@@ -1,0 +1,10 @@
+{
+  "agents": {
+    "vibe_curator_agent": {
+      "agent_id": "6999619d72a2e3b0eaab9771",
+      "name": "Vibe Curator Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    }
+  }
+}

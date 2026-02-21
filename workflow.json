@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Vibe Preferences",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "vibe_curator_agent",
+      "type": "Agent",
+      "label": "Vibe Curator Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Curated Itinerary",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "vibe_curator_agent"
+    },
+    {
+      "source": "vibe_curator_agent",
+      "target": "output_node"
+    }
+  ]
+}
